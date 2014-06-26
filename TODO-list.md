@@ -1,0 +1,11 @@
+# TODO list of items to be completed before release
+## Data Presentation
+### User Screens
+1. Zoom for FFT-Power (in progress)
+2. Select sensors by frequency range.
+3. Data download.
+4. Server API documentation.
+5. Load testing.
+
+### Admin Screens
+All the admin screens have to be implemented.
