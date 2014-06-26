@@ -9,3 +9,8 @@
 
 ### Admin Screens
 All the admin screens have to be implemented.
+
+## Sensor
+### USRP
+1. Handle communication link failures of HTTP post.
+2. Update to transfer spec 1.0.8.
