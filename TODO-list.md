@@ -13,4 +13,5 @@ All the admin screens have to be implemented.
 ## Sensor
 ### USRP
 1. Handle communication link failures of HTTP post.
+3. Detect overload.
 2. Update to transfer spec 1.0.8.
