@@ -8,7 +8,10 @@
 5. Load testing.
 
 ### Admin Screens
-All the admin screens have to be implemented.
+-- Display of System messages.
+-- Display details of Data messages (such as comment fields, not usually of interest to users).
+-- Set up passwords and manage users.
+-- All the admin screens have to be implemented.
 
 ## Sensor
 ### USRP
