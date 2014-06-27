@@ -1,11 +1,12 @@
 # TODO list of items to be completed before release
 ## Data Presentation
 ### User Screens
-1. Zoom for FFT-Power (in progress)
-2. Select sensors by frequency range.
-3. Data download.
-4. Server API documentation.
-5. Load testing.
+
+1. Select sensors by frequency range.
+2. Data download.
+3. Server API documentation.
+4. Load testing.
+5. Regression testing test suite.
 
 ### Admin Screens
 
