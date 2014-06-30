@@ -2,11 +2,12 @@
 ## Data Presentation
 ### User Screens
 
-1. Select sensors by frequency range.
-2. Data download.
-3. Server API documentation.
-4. Load testing.
-5. Regression testing test suite.
+
+1. Data download.
+2. Server API documentation.
+3. Load testing.
+4. Regression testing test suite.
+5. Spectrogram Streaming for live data.
 
 ### Admin Screens
 
