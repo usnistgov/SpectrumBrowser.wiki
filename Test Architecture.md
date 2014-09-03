@@ -11,15 +11,18 @@ Here is an example test session ( all paths are relative to the project root):
   Wait till it initializes
  
   Start the web services container:
-
+`
   gunicorn -w 1 -k flask_sockets.worker flaskr:app  -b '0.0.0.0:8000' --debug --log-file - --error-logfile -
+`
 
 Note that all debug output will be logged to the console. For debugging purposes, in this example, authentication has been disabled. The session id guest-123 has been hard coded into the code. Let us exercise the API call that gets all the location and system information corresponding to what goes on the first screen.
  
+`
    curl -X POST http://localhost:8000/spectrumbrowser/getLocationInfo/guest-123
+`
 
 The reply from curl will be directly printed on the screen:
-
+`
   {
   "locationMessages": [
     {
@@ -48,6 +51,8 @@ The reply from curl will be directly printed on the screen:
     }, ....
 
   }
+
+`
 
 To automate the testing, we need to pre-load the data with a pre-defined test dataset and test the output to see if we get what we expect. Further, we need to test for error conditions such as data or specific messages not being present in the database.
 
