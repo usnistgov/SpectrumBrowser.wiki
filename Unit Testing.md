@@ -7,7 +7,9 @@ Unit testing the API of the system does not require you to start up the web brow
 Here is an example test session ( all paths are relative to the project root):
 
   Start the database server (assume it has already been populated):
+`
   mongod -dbpath data/db/
+`
   Wait till it initializes
  
   Start the web services container:
