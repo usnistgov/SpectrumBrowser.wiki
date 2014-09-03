@@ -11,6 +11,7 @@ Here is an example test session ( all paths are relative to the project root):
   Wait till it initializes
  
   Start the web services container:
+
 `
   gunicorn -w 1 -k flask_sockets.worker flaskr:app  -b '0.0.0.0:8000' --debug --log-file - --error-logfile -
 `
@@ -22,6 +23,8 @@ Note that all debug output will be logged to the console. For debugging purposes
 `
 
 The reply from curl will be directly printed on the screen:
+
+
 `
   {
   "locationMessages": [
