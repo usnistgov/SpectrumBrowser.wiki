@@ -52,9 +52,7 @@ The reply from curl will be directly printed on the screen:
       "tStartLocalTimeTzName": "EDT", 
       "timeZone": "America/New_York"
     }, ....
-
   }
-
 `
 
 To automate the testing, we need to pre-load the data with a pre-defined test dataset and test the output to see if we get what we expect. Further, we need to test for error conditions such as data or specific messages not being present in the database.
