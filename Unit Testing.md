@@ -1,6 +1,6 @@
 # Unit testing the system
 
-Unit testing the API of the system does not require you to start up the web browser. The API of the system can be entirely tested using the Unix Curl command. Curl allows you to interact with the flask service container directly using HTTP. The following diagram shows a test deployment. If you want to just test the web API from a previously populated Database you do not need to start the sensor. 
+Unit testing the API of the system does not require you to start up the web browser or gunicorn or the front end web server (NGINX). The API of the system can be entirely tested using the Unix Curl command. Curl allows you to interact with the flask service container directly using HTTP. The following diagram shows a test deployment. If you want to just test the web API from a previously populated Database you do not need to start the sensor. 
 
 ![](https://github.com/usnistgov/SpectrumBrowser/blob/master/documents/testing/test-architecture.png)
 
