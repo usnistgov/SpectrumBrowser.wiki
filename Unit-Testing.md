@@ -1,4 +1,4 @@
-# Unit testing the system
+## Unit testing the web API of the system
 
 Unit testing the API of the system does not require you to start up the web browser or gunicorn or the front end web server (NGINX). The API of the system can be entirely tested using the Unix Curl command. Curl allows you to interact with the flask service container directly using HTTP. The following diagram shows a test deployment. If you want to just test the web API from a previously populated Database you do not need to start the sensor. 
 
@@ -58,6 +58,16 @@ The reply from curl will be directly printed on the screen:
 `
 
 To automate the testing, we need to pre-load the data with a pre-defined test dataset and test the output to see if we get what we expect. Further, we need to test for error conditions such as data or specific messages not being present in the database.
+
+## Testing Streaming without a sensor
+
+Here are the instructions:
+
+1. Start gunicorn and memcache. You can do this using sh start-gunicorn.sh
+
+2. You can test streaming using python test-streaming-socket.py -data data/gburg/LTE_UL_bc17_ts109_stream_30m.dat
+
+Mail mranga@nist.gov for this file. It is quite large.
 
   
    
