@@ -5,7 +5,7 @@ The following diagram shows how Streaming is implemented in our system. The Stre
 2. Apply an aggregation filter on the aggregated data (we have two filters defined - MEAN and MAX_HOLD).
 3. Write the aggregated vector into a memory cache.
 
-The web browser keeps a persistent connection to the web server via a web socket. The Streaming Server services this connection by writing the aggregated spectrum out to the web socket. Thus the spectrogram in the web browser is entirely driven by server push.
+The moving spectrogram in the web browser is entirely driven by server push. This is implemented as follows: The web browser keeps a persistent connection to the web server via a web socket. The Web Server services this connection by writing the aggregated spectrum out to the web socket at periodic intervals. In order to do so, the Web Server looks in the memory cache that it shares with the Streaming Server for updates. Only a single aggregated spectrum is maintained in the cache for a given sensor. 
 
 At periodic intervals (configurable via the administrator interface), the Streaming server captures a spectrogram and deposits it into the Spectrum Database for static analysis.
 
