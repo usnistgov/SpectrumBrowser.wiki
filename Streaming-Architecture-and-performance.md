@@ -1,3 +1,4 @@
+## Streaming Server Architecture
 
 The following diagram shows how Streaming is implemented in our system. The Streaming Server runs as a separate process and handles inbound connections from sensors with Streaming enabled (such as LTE sensors). Such sensors continuously monitor the spectrum over a band of frequencies and periodically send a power spectrum vector (typically once every milisecond) which is obtained by computing a FFT over the band and binning the result into a vector of bins. The number of bins is determined by the number of resource blocks for the band being monitored. The Streaming Server does the following processing with the inbound data for presentation to a web browser:
 
@@ -14,3 +15,9 @@ Finally, the streaming server keeps track of an occupancy vector. An occupancy v
 
 
 ![](https://github.com/usnistgov/SpectrumBrowser/blob/master/documents/system-arch/MSOD-Streaming-Arch.png)
+
+## Performance 
+
+### Scaling with background load
+
+![](https://github.com/usnistgov/SpectrumBrowser/blob/master/flask/unit-tests/timing.png)
