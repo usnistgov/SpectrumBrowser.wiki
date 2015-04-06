@@ -1,6 +1,8 @@
 ## Streaming Server Architecture
 
-The following diagram shows how Streaming is implemented in our system. The Streaming Server runs as a separate process and handles inbound connections from sensors with Streaming enabled (such as LTE sensors). Such sensors continuously monitor the spectrum over a band of frequencies and periodically send a power spectrum vector (typically once every milisecond) which is obtained by computing a FFT over the band and binning the result into a vector of bins. The number of bins is determined by the number of resource blocks for the band being monitored. The Streaming Server does the following processing with the inbound data for presentation to a web browser:
+The following diagram shows how Streaming is implemented in our system. The Streaming Server runs as a separate process and handles inbound connections from sensors with Streaming enabled (such as LTE sensors). When a connection from a sensor is received, the Streaming Server, forks a new python interpreter in a separate process to handle the inbound connection and sensor data stream.
+
+A Streaming Sensor continuously monitors the spectrum over a fixed band of frequencies and periodically sends a power spectrum vector (typically once every milisecond) which is obtained by computing a FFT over the band and binning the result into a vector of bins. The number of bins is determined by the number of resource blocks for the band being monitored. The Streaming Server does the following processing with the inbound data for presentation to a web browser:
 
 1. Gather the data into an aggregated vector with a pre-defined aggregation window size (defined as a time interval) that is selectable when the sensor is configered. 
 2. Apply an aggregation filter on the aggregated data (we have two filters defined - MEAN and MAX_HOLD).
@@ -10,7 +12,7 @@ The moving spectrogram in the web browser is entirely driven by server push. Thi
 
 At periodic intervals (configurable via the administrator interface), the Streaming server captures a spectrogram and deposits it into the Spectrum Database for static analysis.
 
-Finally, the streaming server keeps track of an occupancy vector. An occupancy vector is a binary vector which is computed by comparing each power value in the power vector to a threshold that is defined in the sensor configuration. Each time the occupancy vector changes, the streaming server publishes a new occupancy vector to an occupancy alert server, which, in turn, notifies subscribed external clients of occupancy changes. 
+Finally, the Streaming Server keeps track of an occupancy vector. An occupancy vector is a binary vector which is computed by comparing each power value in the power vector to a threshold that is defined in the sensor configuration. Each time the occupancy vector changes, the streaming server publishes a new occupancy vector to an occupancy alert server, which, in turn, notifies subscribed external clients of occupancy changes. 
 
 
 
@@ -18,6 +20,14 @@ Finally, the streaming server keeps track of an occupancy vector. An occupancy v
 
 ## Performance 
 
+The following diagram [TBD] shows our test setup. The test setup works by generating a fixed number of background streams that concurrently stream a captured stream to the server. We then start a test stream which sends out a pulse periodically, at one second intervals, and measures the time for an alert to be delivered for that pulse. Since all timings are done on the same machine, there is no issue with time clock synchronization. 
+
+
+Our tests were performed using a load generator that ran in a separate machine and generated a background load of streams. The test server is a 4 core 64 bit, intel processor YYY Mhz clock linux server with XXX Meg. of physical memory. 
+
 ### Scaling with background load
+
+The fact that the streaming server (and its forked children) run in their own processes, separates the web server load from the streaming load. Each stream soaks up about 60% of one core. We start seeing degradation beyond 5 concurrrent streams.
+
 
 ![](https://github.com/usnistgov/SpectrumBrowser/blob/master/flask/unit-tests/timing.png)
