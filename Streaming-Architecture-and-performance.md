@@ -20,10 +20,11 @@ Finally, the Streaming Server keeps track of an occupancy vector. An occupancy v
 
 ## Performance 
 
-The following diagram [TBD] shows our test setup. The test setup works by generating a fixed number of background streams that concurrently stream a captured stream to the server. We then start a test stream which sends out a pulse periodically, at one second intervals, and measures the time for an alert to be delivered for that pulse. Since all timings are done on the same machine, there is no issue with time clock synchronization. 
+The following diagram shows our test setup. The test setup works by generating a number of background streams from load generators that concurrently stream a capture from a file to the server. We mimic a sensor by streaming 56 values every milisecond from the load generator. We then start a test stream which sends out a pulse periodically, at one second intervals, and measures the time for an alert to be delivered for that pulse. Since all timings are done on the same machine, there is no issue with time clock synchronization. 
 
+![](https://github.com/usnistgov/SpectrumBrowser/blob/master/documents/testing/OccupancyAlert-tester.png)
 
-Our tests were performed using a load generator that ran in a separate machine and generated a background load of streams. The test server is a 4 core 64 bit, intel processor YYY Mhz clock linux server with XXX Meg. of physical memory. 
+Our tests were performed using a load generator that ran as separate processes and generated a background load of streams. The test server is a 4 core 64 bit, intel processor YYY Mhz clock linux server with XXX Meg. of physical memory. 
 
 ### Scaling with background load
 
