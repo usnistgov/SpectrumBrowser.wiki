@@ -16,7 +16,7 @@ Finally, the Streaming Server keeps track of an occupancy vector. An occupancy v
 
 
 
-![](https://github.com/usnistgov/SpectrumBrowser/blob/master/documents/system-arch/MSOD-Streaming-Arch.png)
+![](https://github.com/usnistgov/SpectrumBrowser/blob/master/documents/testing/MSOD-Streaming-Arch.png)
 
 ## Performance 
 
