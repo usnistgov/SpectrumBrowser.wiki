@@ -17,6 +17,7 @@ Now exercise the user interface. In the directory flask/unit-tests/ you will fin
 
 
 Restart gunicorn as follows:
+    
     sh stop-gunicorn.sh
     sh start-gunicorn-run-testcases.sh
 
