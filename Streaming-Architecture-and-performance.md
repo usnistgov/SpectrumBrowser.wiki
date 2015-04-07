@@ -24,11 +24,13 @@ The following diagram shows our test setup. The test setup works by generating a
 
 ![](https://github.com/usnistgov/SpectrumBrowser/blob/master/documents/testing/OccupancyAlert-Tester.png)
 
-Our tests were performed using a load generator that ran as separate processes and generated a background load of streams. The test server is a 4 core 64 bit, intel processor YYY Mhz clock linux server with XXX Meg. of physical memory. 
+The test server is a 4 core 64 bit, intel processor YYY Mhz clock linux server with XXX Meg. of physical memory. 
 
 ### Scaling with background load
 
-The fact that the streaming server (and its forked children) run in their own processes, separates the web server load from the streaming load. Each stream soaks up about 60% of one core. We start seeing degradation beyond 5 concurrrent streams.
+The fact that the streaming server (and its forked children) run in their own processes, separates the web server load and each sensor load from influencing the behavior of other sensors. Each stream soaks up about 60% of one core. We start seeing degradation beyond 5 concurrrent streams.
 
 
 ![](https://github.com/usnistgov/SpectrumBrowser/blob/master/flask/unit-tests/timing.png)
+
+The streaming servers are currently written in Python - leading to high CPU and memory overhead. We plan to re-write this component using Java or C++ in order to reduce resource utilization and increase performance. 
