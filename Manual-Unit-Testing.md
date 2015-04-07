@@ -65,9 +65,13 @@ Here are the instructions:
 
 1. Start gunicorn and memcache. You can do this using sh start-gunicorn.sh
 
-2. You can test streaming using python test-streaming-socket.py -data data/gburg/LTE_UL_bc17_ts109_stream_30m.dat
+2. You can test streaming using 
 
-Mail mranga@nist.gov for this file. It is quite large.
+   python test-streaming-socket.py -data data/gburg/LTE_UL_bc17_ts109_stream_30m.dat
+
+Point your browser to the GUI and navigate to the live sensor stream.
+
+Mail mranga@nist.gov for the ...stream_30m.dat file. It is quite large.
 
   
    
