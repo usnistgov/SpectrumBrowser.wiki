@@ -67,7 +67,7 @@ Here are the instructions:
 
 2. You can test streaming using 
 
-    python test-streaming-socket.py -data data/gburg/LTE_UL_bc17_ts109_stream_30m.dat
+       python test-streaming-socket.py -data data/gburg/LTE_UL_bc17_ts109_stream_30m.dat
 
 Point your browser to the GUI and navigate to the live sensor stream.
 
