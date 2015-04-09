@@ -31,6 +31,6 @@ The test server is a 4 core 64 bit, intel processor YYY Mhz clock linux server w
 Given that we have implemented our system in Python, in order to better utilize server resources, the streaming service (and each of its forked children) and the web services containers each run in their own processes. This separates the web server load and from sensor load and allows the system to scale with the number of cores on the server. Each stream soaks up about 60% of one core. We start seeing degradation beyond 5 concurrrent streams.
 
 
-![](https://github.com/usnistgov/SpectrumBrowser/blob/documents/flask/documents/testing/test-results/streaming-load-test-timings.png)
+![](https://github.com/usnistgov/SpectrumBrowser/blob/documents/testing/test-results/streaming-load-test-timings.png)
 
 The use of Python results in high CPU and memory overhead. We plan to re-write this component using Java or C++ in order to reduce resource utilization and increase performance. 
