@@ -12,11 +12,21 @@ The moving spectrogram in the web browser is entirely driven by server push. Thi
 
 At periodic intervals (configurable via the administrator interface), the Streaming server captures a spectrogram and deposits it into the Spectrum Database for static analysis.
 
-Finally, the Streaming Server keeps track of an occupancy vector. An occupancy vector is a binary vector which is computed by comparing each power value in the power vector to a threshold that is defined in the sensor configuration. Each time the occupancy vector changes, the streaming server publishes a new occupancy vector to an occupancy alert server, which, in turn, notifies subscribed external clients of occupancy changes. 
+ ![](https://github.com/usnistgov/SpectrumBrowser/blob/master/documents/testing/MSOD-Streaming-Arch.png)
+
+## Occupancy Alerts
+
+Alerts are delivered using a publish/subscribe interface. An alert subscriber subscribes for changes in spectrum occupancy by subscribing to an occupancy event stream. 
+
+The Streaming Server keeps track of a per sensor occupancy vector. An occupancy vector is a binary vector which is computed by comparing each power value in the power vector to a threshold that is defined in the sensor configuration. Each time the occupancy vector changes, the streaming server publishes a new occupancy vector to an occupancy alert server, which, in turn, notifies subscribed external clients of occupancy changes.
+
+The publish/subscribe interface is asynchronous. A client may subscribe to alerts independent of whether the sensor is running at the time the subscription is made. Sensors may be started or stopped without affecting the connection state of the subscription client. A subscription client connects to the publish server and registers for alert by providing a Sensor ID. It then reads the socket through which it connected. Each time the occupancy changes, the occupancy alert publisher writes out a new occupancy vector. 
+
+Internally, we implement this mechanism using the ZeroMQ messaging library which is used to route occupancy change notifications from the process that reads the sensor data to the occupancy alert server.
 
 
 
-![](https://github.com/usnistgov/SpectrumBrowser/blob/master/documents/testing/MSOD-Streaming-Arch.png)
+
 
 ## Performance 
 
@@ -28,9 +38,13 @@ The test server is a 4 core 64 bit, intel processor YYY Mhz clock linux server w
 
 ### Scaling with background load
 
+
+
 Given that we have implemented our system in Python, in order to better utilize server resources, the streaming service (and each of its forked children) and the web services containers each run in their own processes. This separates the web server load and from sensor load and allows the system to scale with the number of cores on the server. Each stream soaks up about 60% of one core. We start seeing degradation beyond 5 concurrrent streams.
 
 
 ![](https://github.com/usnistgov/SpectrumBrowser/blob/master/documents/testing/test-results/streaming-load-test-timings.png)
 
 The use of Python results in high CPU and memory overhead. We plan to re-write this component using Java or C++ in order to reduce resource utilization and increase performance. 
+
+We ran the tests with the server unloaded (no background streams) and the tester colocated with the server,thus making the network overhead minimal. The alert delivery latency in this case is : Mean latency =  0.00143 s. Std Deviation =  0.000573 s. These measurements give an estimate of the processing overhead on the server when network latency is factored out. 
