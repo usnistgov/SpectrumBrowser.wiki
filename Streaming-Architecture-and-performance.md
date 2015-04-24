@@ -16,7 +16,7 @@ At periodic intervals (configurable via the administrator interface), the Stream
 
 ## Occupancy Alerts
 
-Alerts are delivered using a publish/subscribe interface. An alert subscriber subscribes for changes in spectrum occupancy by subscribing to an occupancy event stream. 
+Alerts are delivered using a publish/subscribe interface. An alert subscriber subscribes for changes in spectrum occupancy by subscribing to an occupancy event stream for a sensor of interest. 
 
 The Streaming Server keeps track of a per sensor occupancy vector. An occupancy vector is a binary vector which is computed by comparing each power value in the power vector to a threshold that is defined in the sensor configuration. Each time the occupancy vector changes, the streaming server publishes a new occupancy vector to an occupancy alert server, which, in turn, notifies subscribed external clients of occupancy changes.
 
