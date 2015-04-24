@@ -40,9 +40,8 @@ The test server is a 4 core 64 bit, intel processor with the following specifica
     cpu MHz	: 2500.000
     cache size	: 10240 KB
 
-The amount of physical memory on the server is  8119940 kB.
+The amount of physical memory on the server is 8119940 kB.
 
-YYY Mhz clock linux server with XXX Meg. of physical memory. 
 
 ### Scaling with background load
 
