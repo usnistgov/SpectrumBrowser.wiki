@@ -34,7 +34,15 @@ The following diagram shows our test setup. The test setup works by generating a
 
 ![](https://github.com/usnistgov/SpectrumBrowser/blob/master/documents/testing/OccupancyAlert-Tester.png)
 
-The test server is a 4 core 64 bit, intel processor YYY Mhz clock linux server with XXX Meg. of physical memory. 
+The test server is a 4 core 64 bit, intel processor with the following specifications for each core:
+
+    model name	: Intel(R) Xeon(R) CPU E5-2609 v2 @ 2.50GHz
+    cpu MHz	: 2500.000
+    cache size	: 10240 KB
+
+The amount of physical memory on the server is  8119940 kB.
+
+YYY Mhz clock linux server with XXX Meg. of physical memory. 
 
 ### Scaling with background load
 
