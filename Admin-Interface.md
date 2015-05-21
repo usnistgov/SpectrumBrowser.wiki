@@ -1,4 +1,14 @@
-The MSOD Admin interface provides a means to configure MSOD. The following functions are supported by the Admin interface:
+The MSOD Admin interface provides a means to configure MSOD services and sensors. The admin interface is accessed using:
+   
+       https://<host>:<port>/admin
+
+Admin actions always require a login. The initial login is 
+
+
+        admin@nist.gov with password Administrator12! 
+
+
+ The following functions are supported by the Admin interface:
 
 - System Configuration.
 - Sensor Configuration.
