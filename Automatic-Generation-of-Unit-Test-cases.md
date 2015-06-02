@@ -10,7 +10,7 @@ Start gunicorn using
 
 Where testcases-file.json is a file name for a file where you want to store the generated test cases. This will set up environment appropriately and start gunicorn. Note that these settings will re-use the session ID and bypass sessionId checking. 
 
-Now exercise the user interface. In the directory flask/unit-tests/ you will find a file called unit-tests.json. This file will contain a bunch of json that describes the URL and the expected output for interactions with the web server. You can now use another tool to run these tests. To do so, proceeed as follows:
+Now exercise the user interface. In the directory flask/ you will find a file called unit-tests.json. This file will contain a bunch of json that describes the URL and the expected output for interactions with the web server. You can now use another tool to run these tests. To do so, proceeed as follows:
 
 ### Running previously generated test cases
 
