@@ -3,6 +3,8 @@
 This wiki is the main source of documentation for the Spectrum Browser project, developed as a joint effort by [NIST](http://www.nist.gov) and [NTIA](http://www.its.bldrdoc.gov).
 
 Sections in Wiki,
-* [Administration Interface](Administration Interface)
-* [Testing Modules](MSOD Testing)
+* [Project Desription](1 Project Desription)
+* [Administration Interface](2 Administration Interface)
+* [Testing Modules](3 MSOD Testing)
+* [Upgrading](4 Upgrading)
 
