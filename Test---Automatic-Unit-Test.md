@@ -1,6 +1,6 @@
-Unit tests may be generated automatically and run as follows 
+### Automatic Unit Test
 
-### Test Case Generation
+## Test Case Generation
  
 Load a standard data set that you want to test against using populate_db.py
 
