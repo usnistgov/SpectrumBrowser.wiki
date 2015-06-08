@@ -1,1 +1,1 @@
-Welcome to the SpectrumBrowser wiki!
+## Welcome to the SpectrumBrowser wiki!
