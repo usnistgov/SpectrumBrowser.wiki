@@ -41,7 +41,12 @@ The meta-data exported by a peer consists of summary data - i.e. the sensors hos
 The Account Management interface allows Administrators to add new users to the system. If the system is password protected, users will be challenged for their password when they attempt to log into the system. If the system is not password protected, only users with administrative privilege will be challenged for password when they try to access the admin portal.
 
 ## Session Management
-## System resource utilzation and service liveness
+
+The session management interface allows Administrators to see currently active web sessions and apply a future lock so that new web session creation will be locked after the current sessions expire. Certain operations such as record clean-up and global re-computation of occupancy numbers are best done when there are no users on the system. This facility allows an Administrator to achieve that state before launching such operations.
+
+## System resource utilization and service liveness
+
+These facilities allow the administrator to monitor resource usage and service state. The administrator may, for example, block users from accessing the system by stopping the spectrumbrowser service.
 
 
 
