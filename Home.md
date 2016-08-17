@@ -9,10 +9,15 @@ Sections in Wiki,
    * [Adding Peers](2.2 Adding Peers)
 * [ REST API Invocation Examples] 
    * [Sensor Configuration] (Sensor Configuration)
+   * [Establish a session with the server] (Server Login)
+   * [Frequency Bands] (Get all the supported frequency bands from the server)
+   * [Sensor Ids for a given frequency band] (Get the sensor ID's that that are enabled for a given frequency band)
+   * [Sensor locations] (Get a list of locations <lat,lon,alt> for a given sensor)
+   * [Last data message] (Get the time of the last acquisition reported by the sensor for a given location)
    * [Generating Occupancy Reports] (Generating Occupancy Reports)
-   * [Generating Spectrograms] (Generating Spectrograms)
-   * [Querying a sensor for Location and System Information](Querying a sensor for location and system information)
-   * [Querying the server for monitored frequency bands](Querying the server for monitored frequency bands)
+   * [Generating Spectrograms] (Generate a Spectrogram)
+   * [Querying a sensor for Location and System Information](Query a sensor for location and system information)
+   * [Querying the server for monitored frequency bands](Query the server for monitored frequency bands)
 * [Testing Modules](3 Testing Main Page)
 * [Upgrading](4 Upgrading to Newer Versions of the Specification)
 
