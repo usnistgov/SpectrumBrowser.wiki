@@ -37,6 +37,9 @@ A server may federate with other servers to export meta-data. Servers with login
 The meta-data exported by a peer consists of summary data - i.e. the sensors hosted by the server, their locations and summary occupancies. The exported meta-data is soft-state (i.e. with a time-to live specified in the Configuration page). The server that receives the meta-data discards it after it is expired.
 
 ## Account Management
+
+The Account Management interface allows Administrators to add new users to the system. If the system is password protected, users will be challenged for their password when they attempt to log into the system. If the system is not password protected, only users with administrative privilege will be challenged for password when they try to access the admin portal.
+
 ## Session Management
 ## System resource utilzation and service liveness
 
