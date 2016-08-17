@@ -1,0 +1,1 @@
+MSOD supports comprehensive list of REST API to allow users and external visualization and analytic tools to interact with the system. The Web application for visualization of the captured data is one use case for the REST API but other use cases may be envisioned. The code snippets below will give you a few illustrative examples to get started with the REST API.
