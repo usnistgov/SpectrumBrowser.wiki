@@ -7,9 +7,10 @@ Sections in Wiki,
 * [Administration Interface](2 Administration Interface)
    * [Sensor Configuration and Operation](2.1 Sensor Configuration and Operation)
    * [Adding Peers](2.2 Adding Peers)
-* [ REST API Invocation Examples] 
+* [ REST API Invocation Examples] (Rest API Examples)
    * [Sensor Configuration] (Sensor Configuration)
-   * [Establish a session with the server] (Server Login)
+   * [Establish a session with the server as a user] (User Log In)
+   * [Log in as an administrator] (Admin Log In)
    * [Frequency Bands] (Get all the supported frequency bands from the server)
    * [Sensor Ids for a given frequency band] (Get the sensor ID's that that are enabled for a given frequency band)
    * [Sensor locations] (Get a list of locations <lat,lon,alt> for a given sensor)
