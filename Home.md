@@ -5,7 +5,7 @@ This wiki is the main source of documentation for the Spectrum Browser project, 
 Sections in Wiki,
 * [Project Desription](1 Project Description)
 * [Administration Interface](2 Administration Interface)
-* [Sensor Configuration and Operation](2.1 Sensor Configuration and Operation)
+   * [Sensor Configuration and Operation](2.1 Sensor Configuration and Operation)
 * [Testing Modules](3 Testing Main Page)
 * [Upgrading](4 Upgrading to Newer Versions of the Specification)
 
