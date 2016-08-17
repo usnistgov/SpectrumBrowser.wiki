@@ -1,1 +1,0 @@
-## Adding and configuring new sensors
