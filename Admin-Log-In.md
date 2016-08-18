@@ -7,6 +7,9 @@ Here is how you can get a session token to interact with the server as an admini
         params["emailAddress"] = "admin@nist.gov"
         params["password"] = "Administrator12!"
         params["privilege"] = "admin"
+
+        webPort = "8443"
+        host = MSOD_WEB_HOST
         r = requests.post(
             "https://" + host + ":" + webPort + "/admin/authenticate",
             data=json.dumps(params),
