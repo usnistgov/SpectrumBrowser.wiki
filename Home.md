@@ -9,7 +9,7 @@ Sections in Wiki,
    * [Adding Peers](2.2 Adding Peers)
 * [ REST API Invocation Examples] (Rest API Examples)
    * [Sensor Configuration] (Sensor Configuration)
-   * [Establish a session with the server as a user] (User Log In)
+   * [Establish a session with the server as a user] (Getting a user token)
    * [Log in as an administrator] (Admin Log In)
    * [Frequency Bands] (Get all the supported frequency bands from the server)
    * [Sensor Ids for a given frequency band] (Get the sensor ID's that that are enabled for a given frequency band)
