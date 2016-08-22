@@ -13,7 +13,7 @@ Sections in Wiki,
    * [Log in as an administrator] (Admin Log In)
    * [Frequency Bands] (Get all the supported frequency bands from the server)
    * [Sensor Ids for a given frequency band] (Get the sensor ID's that that are enabled for a given frequency band)
-   * [Sensor locations] (Get a list of locations <lat,lon,alt> for a given sensor)
+   * [Sensor locations and band information] (Get a list of locations <lat,lon,alt> for a given sensor)
    * [Last data message] (Get the time of the last acquisition reported by the sensor for a given location)
    * [Generating Occupancy Reports] (Generating Occupancy Reports)
    * [Generating Spectrograms] (Generate a Spectrogram)
