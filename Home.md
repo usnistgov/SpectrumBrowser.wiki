@@ -17,7 +17,7 @@ Sections in Wiki,
    * [Last data message] (Get the time of the last acquisition reported by the sensor for a given location)
    * [Generating Occupancy Reports] (Generating Occupancy Reports)
    * [Generating Spectrograms] (Generate a Spectrogram)
-   * [Querying a sensor for Location and System Information](Query a sensor for location and system information)
+   * [Get System Information for a Sensor](Get System Information for Sensor)
    * [Querying the server for monitored frequency bands](Query the server for monitored frequency bands)
 * [Testing Modules](3 Testing Main Page)
 * [Upgrading](4 Upgrading to Newer Versions of the Specification)
