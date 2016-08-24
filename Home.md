@@ -8,6 +8,9 @@ Sections in Wiki,
    * [Sensor Configuration and Operation](2.1 Sensor Configuration and Operation)
    * [Adding Peers](2.2 Adding Peers)
 * [ REST API Invocation Examples] (Rest API Examples)
+
+Note that all REST invocations use HTTP POST ( as a guard against Web Caches).
+
    * [Sensor Configuration] (Sensor Configuration)
    * [Establish a session with the server as a user] (Getting a user token)
    * [Log in as an administrator] (Admin Log In)
