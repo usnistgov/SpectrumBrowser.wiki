@@ -18,7 +18,6 @@ Sections in Wiki,
    * [Generating Occupancy Reports] (Generating Occupancy Reports)
    * [Generating Spectrograms] (Generate a Spectrogram)
    * [Get System Information for a Sensor](Get System Information for Sensor)
-   * [Querying the server for monitored frequency bands](Query the server for monitored frequency bands)
 * [Testing Modules](3 Testing Main Page)
 * [Upgrading](4 Upgrading to Newer Versions of the Specification)
 
